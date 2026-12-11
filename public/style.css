@@ -789,3 +789,9 @@ body {
 .auth-links.one {
   justify-content: center;
 }
+
+/* bookmark popup: same card as the camera one, in a friendlier colour */
+.cam-icon.bookmark-icon {
+  background: #e6f8ef;
+  color: #00a862;
+}
